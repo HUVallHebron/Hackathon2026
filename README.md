@@ -39,15 +39,48 @@ Repositori dels projectes participants en la Hackathon Vall d'Hebron 2026
 -   **Alisson Licona** 
 
 ### EQUIP ASSISTENCIAL
+-   **Anna Boixadera**
+-   **Pablo Buck**
+-   **Alexia  Garcia** 
+-   **Joaquín Martínez** 
 
 ## Repte 1 DMAE2 (Vies Clíniques DMAE)
 ### EQUIP TÈCNIC
+-   **Maria Fité** 
+-   **Lourdes  Casado** 
+-   **Mireia Calvo** 
+-   **Sabina Planas**
+-   **Israel Torrico** 
+
 ### EQUIP ASSISTENCIAL
+-   **Marta  Garrido**
+-   **Jordi Blajé** 
+-   **Daniel Pola** 
 
 ## Repte 2 ASMA (Informes One Health)
 ### EQUIP TÈCNIC
+-   **Adrián González** 
+-   **Johana Mora** 
+-   **Marc Ponce** 
+-   **Ezequiel Bernatene** 
+-   **Marta González** 
+
 ### EQUIP ASSISTENCIAL
+-   **Carlos Galera** 
+-   **Paula Galvan**
+-   **Juan Carlos Gallego**
 
 ## Repte 2 ICC (Informes One Health)
 ### EQUIP TÈCNIC
+-   **Petter Peñafiel** 
+-   **Clara Brunet** 
+-   **Dannyel Humberto Cortes** 
+-   **Lorena gracia** 
+-   **Brenda  Mancini** 
+
 ### EQUIP ASSISTENCIAL
+-   **Nuria Rivas** 
+-   **Blanca Borras**
+-   **Mar Takiguchi** 
+
+
